@@ -1,0 +1,67 @@
+PIN RUSH - SOURCE-AVAILABLE, ALL RIGHTS RESERVED LICENSE
+Copyright (c) 2025 DiforNet. All Rights Reserved.
+
+Author, Owner and Licensor: DiforNet
+Location: Palakkad, Kerala, India
+Contact: difornet.official@gmail.com
+Effective date: 03 December 2026
+
+PIN RUSH (the "Software") includes all source code, artwork, game design,
+mechanics, text, audio, and associated files in this repository.
+
+1. OWNERSHIP
+DiforNet is the sole author and owner of all copyright, title, and other
+intellectual property rights in the Software. Nothing in this License or in
+the public availability of this repository transfers any ownership or grants
+any right except as stated in Sections 2 and 3.
+
+2. NO USE WITHOUT WRITTEN AGREEMENT
+No person or organization may use, run in a product or service, copy,
+modify, create derivative works from, distribute, publish, mirror, host,
+sublicense, sell, rent, or reverse-engineer the Software, in whole or in
+part, unless DiforNet has first granted that person or organization
+permission in a written agreement signed by DiforNet. This applies to
+commercial and non-commercial use alike. Permission is granted only to the
+extent, for the purposes, and for the term stated in that written agreement.
+
+3. CURRENT AUTHORIZED LICENSEE
+As of the effective date, the following organization holds a written grant
+from DiforNet:
+
+    Gentix Science Ltd
+    Amravati, Maharashtra, India
+    gentixscience@gmail.com | +91 8237913127
+
+Gentix Science Ltd may use the Software within the scope of its written
+agreement with DiforNet. Unless that agreement says otherwise, the grant is
+non-exclusive, non-transferable, and non-sublicensable. A grant to one
+licensee gives no rights to any other person or organization.
+
+4. REQUESTING PERMISSION
+To request a written agreement, contact DiforNet at the address in the
+header of this License. Nothing in this License obliges DiforNet to grant
+permission, and DiforNet may refuse or set any terms it chooses.
+
+5. NOTICES MUST STAY INTACT
+Every permitted copy must keep all copyright, ownership, and attribution
+notices, including the "made by DiforNet" watermark, file headers, and
+metadata. Removing, hiding, or altering them is a breach of this License.
+
+6. PUBLIC REPOSITORY NOTICE
+This repository is public so that the source can be read. Reading the source
+does not grant any right to use it. Any limited right to view or fork a
+public repository that comes only from the terms of the hosting platform
+applies solely inside that platform. It does not allow use, copying, or
+distribution of the Software anywhere else, and it does not override
+Section 2.
+
+7. TERMINATION
+Any breach of this License, or of a written agreement under Section 2,
+automatically ends the rights of the breaching party. That party must stop
+using and distributing the Software and delete all copies.
+
+8. NO WARRANTY, LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. IN NO EVENT SHALL DIFORNET BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
