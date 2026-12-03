@@ -4,6 +4,7 @@ Copyright (c) 2025 DiforNet. All Rights Reserved.
 Author, Owner and Licensor: DiforNet
 Location: Palakkad, Kerala, India
 Contact: difornet.official@gmail.com
+Website: https://difornet.pages.dev
 Effective date: 03 December 2026
 
 PIN RUSH (the "Software") includes all source code, artwork, game design,

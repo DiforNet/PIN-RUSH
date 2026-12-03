@@ -2,7 +2,7 @@
 
 An endless lockpicking game for the "No internet" screen. You are a robber in an old bank at midnight. Every door is locked, and something is chasing you down the hallway. Pick one lock after another, as far as you can get.
 
-Version 0.9.5. By DiforNet.
+Version 1.0.0. By DiforNet.
 
 > **License notice:** this repository is public so the source can be read. It is **not** open source. You may not use, copy, modify, or redistribute it without a written agreement from DiforNet. See [Licensing](#licensing) and [LICENSE](LICENSE.txt).
 
@@ -42,4 +42,4 @@ Copyright (c) 2025 DiforNet. All rights reserved.
 
 DiforNet (Palakkad, Kerala, India) is the sole author and owner. Use of the software requires a written agreement signed by DiforNet. The current authorized licensee is Gentix Science Ltd (Amravati, Maharashtra, India).
 
-To ask for permission, contact DiforNet at **difornet.official@gmail.com**.
+To ask for permission, contact DiforNet at **difornet.official@gmail.com**. Website: https://difornet.pages.dev
